@@ -1,0 +1,99 @@
+figure	panel	material	component	plot_script	result_svg	source_table
+1	A	experimental / illustration	Atlas design and sampling workflow			
+1	B	experimental / illustration	HCR, intensity profile and anatomical grid at 22 hpf			
+1	C	experimental / illustration	HCR, intensity profile and anatomical grid at 22 hpf			
+1	D	experimental / illustration	HCR, intensity profile and anatomical grid at 22 hpf			
+1	E	experimental / illustration	HCR, intensity profile and anatomical grid at 48 hpf			
+1	F	experimental / illustration	HCR, intensity profile and anatomical grid at 48 hpf			
+1	G	experimental / illustration	HCR, intensity profile and anatomical grid at 48 hpf			
+1	H	experimental / illustration	HCR, intensity profile and anatomical grid at 72 hpf			
+1	I	experimental / illustration	HCR, intensity profile and anatomical grid at 72 hpf			
+1	J	experimental / illustration	HCR, intensity profile and anatomical grid at 72 hpf			
+1	K	experimental / illustration	Stage-specific anatomical annotation			
+2	A	computed	48 section profiles	analysis/bulk/Fig2ABC_S5AB_global_correlation_PCA.R	bulk/figures/Fig2A.svg	bulk/tables/Fig2ABC_S5AB/replicate_separated_all_stage_section_profile_correlations.csv
+2	B	computed	Partial R-squared	analysis/bulk/Fig2ABC_S5AB_global_correlation_PCA.R	bulk/figures/Fig2B.svg	bulk/tables/Fig2ABC_S5AB/PCA_PC_stage_AP_LR_association_screen.csv
+2	C	computed	Regional PCA	analysis/bulk/Fig2ABC_S5AB_global_correlation_PCA.R	bulk/figures/Fig2C.svg	bulk/tables/Fig2ABC_S5AB/global_PCA_scores.csv
+2	D	computed	Three-axis effects	analysis/bulk/Fig2D_three_axis_gene_projection.R	bulk/figures/Fig2D.svg	bulk/tables/Fig2D/Fig2D_displayed_3D_coordinates.csv
+2	E	computed	Replicate effects	analysis/bulk/Fig2E_S5D_axis_effect_ranking.R	bulk/figures/Fig2E.svg	bulk/tables/Fig2E_S5D/all_gene_axis_pattern_rankings.csv
+2	F	computed	Scaled replicate profiles	analysis/bulk/Fig2F_stage_AP_LR_profiles.R	bulk/figures/Fig2F.svg	bulk/tables/Fig2F/Fig2F_displayed_replicate_profiles.csv
+2	G	computed	Regional gene grid	analysis/bulk/Fig2G_regional_expression_grids.R	bulk/figures/Fig2G_hoxb3a.svg	bulk/tables/Fig2G/six_gene_TMM_CPM_replicate_mean_source_data.csv
+2	G	computed	Regional gene grid	analysis/bulk/Fig2G_regional_expression_grids.R	bulk/figures/Fig2G_lft1.svg	bulk/tables/Fig2G/six_gene_TMM_CPM_replicate_mean_source_data.csv
+2	G	computed	Regional gene grid	analysis/bulk/Fig2G_regional_expression_grids.R	bulk/figures/Fig2G_mbpa.svg	bulk/tables/Fig2G/six_gene_TMM_CPM_replicate_mean_source_data.csv
+2	G	computed	Regional gene grid	analysis/bulk/Fig2G_regional_expression_grids.R	bulk/figures/Fig2G_shha.svg	bulk/tables/Fig2G/six_gene_TMM_CPM_replicate_mean_source_data.csv
+2	G	computed	Regional gene grid	analysis/bulk/Fig2G_regional_expression_grids.R	bulk/figures/Fig2G_six3b.svg	bulk/tables/Fig2G/six_gene_TMM_CPM_replicate_mean_source_data.csv
+2	G	computed	Regional gene grid	analysis/bulk/Fig2G_regional_expression_grids.R	bulk/figures/Fig2G_sox3.svg	bulk/tables/Fig2G/six_gene_TMM_CPM_replicate_mean_source_data.csv
+2	G	experimental / illustration	WISH images paired with the six computed gene grids			
+3	A	experimental / illustration	Reference integration schematic			
+3	B	computed	Fig3B broad composition	analysis/mapping/02_plot_fig3_composition_and_trajectory.R	mapping/fig3/Fig3B_broad_composition.svg	mapping/source_data/fig3/B_composition_by_replicate.csv
+3	C	computed	Fig3C1 reference atlas neuronal subset	analysis/mapping/02_plot_fig3_composition_and_trajectory.R	mapping/fig3/Fig3C1_reference_atlas_neuronal_subset.svg	mapping/source_data/fig3/C1_stage_matched_atlas_corrected_metadata_and_highlight.csv.gz
+3	C	computed	Fig3C2 neuronal stage weights	analysis/mapping/02_plot_fig3_composition_and_trajectory.R	mapping/fig3/Fig3C2_neuronal_stage_weights.svg	mapping/source_data/fig3/C2_revised_stage_weights.csv.gz
+3	D	computed	Fig3D weighted reference trajectory	analysis/mapping/02_plot_fig3_composition_and_trajectory.R	mapping/fig3/Fig3D_weighted_reference_trajectory.svg	mapping/source_data/fig3/D_revised_stage_weights.csv.gz
+3	E	computed	Fig3E known state pseudotime violin	analysis/mapping/02_plot_fig3_composition_and_trajectory.R	mapping/fig3/Fig3E_known_state_pseudotime_violin.svg	mapping/source_data/fig3/E_known_state_pseudotime_cells.csv.gz
+3	F	computed	Fig3F reference marker pseudotime heatmap	analysis/mapping/02_plot_fig3_composition_and_trajectory.R	mapping/fig3/Fig3F_reference_marker_pseudotime_heatmap.svg	mapping/source_data/fig3/F_reference_marker_pseudotime_bins.csv
+3	G	computed	Fig3 G bulk gene heatmap	analysis/mapping/05_plot_fig3g_fig4_bulk_expression.R	mapping/fig3/Fig3_G_bulk_gene_heatmap.svg	mapping/source_data/fig3_G/G_gene_z_scores_and_feature_usage.csv
+4	A	experimental / illustration	Paired left–right screening schematic			
+4	B	computed	Fig4 B replicate concordance	analysis/mapping/03_screen_fig4_paired_states.R	mapping/fig4/Fig4_B_replicate_concordance.svg	mapping/source_data/fig4_BC/03_all_evaluated_states_with_rebuilt_marker_support.csv
+4	C	computed	Fig4 C candidate ranking	analysis/mapping/03_screen_fig4_paired_states.R	mapping/fig4/Fig4_C_candidate_ranking.svg	mapping/source_data/fig4_BC/05_final_selected_candidates_signed_effect_order.csv
+4	D	computed	Fig4 D olfactory marker MA	analysis/mapping/05_plot_fig3g_fig4_bulk_expression.R	mapping/fig4/Fig4_D_olfactory_marker_MA.svg	mapping/source_data/fig4_bulk/D_MA_supported_markers.csv
+4	E	computed	Fig4 E s100z spatial expression	analysis/mapping/05_plot_fig3g_fig4_bulk_expression.R	mapping/fig4/Fig4_E_s100z_spatial_expression.svg	mapping/source_data/fig4_bulk/four_gene_spatial_heatmap_values.csv
+4	F	experimental / illustration	s100z HCR and intensity profile			
+4	G	computed	Fig4 G or115-1 spatial expression	analysis/mapping/05_plot_fig3g_fig4_bulk_expression.R	mapping/fig4/Fig4_G_or115-1_spatial_expression.svg	mapping/source_data/fig4_bulk/four_gene_spatial_heatmap_values.csv
+4	H	experimental / illustration	or115-1 HCR and intensity profile			
+4	I	computed	Fig4 I fabp10b spatial expression	analysis/mapping/05_plot_fig3g_fig4_bulk_expression.R	mapping/fig4/Fig4_I_fabp10b_spatial_expression.svg	mapping/source_data/fig4_bulk/four_gene_spatial_heatmap_values.csv
+4	J	experimental / illustration	fabp10b HCR and intensity profile			
+4	K	computed	Fig4 K or115-7 spatial expression	analysis/mapping/05_plot_fig3g_fig4_bulk_expression.R	mapping/fig4/Fig4_K_or115-7_spatial_expression.svg	mapping/source_data/fig4_bulk/four_gene_spatial_heatmap_values.csv
+4	L	experimental / illustration	or115-7 HCR and intensity profile			
+5	A	experimental / illustration	otx5 / kctd12.1 / kctd12.2 HCR, profiles and schematic at 22 hpf			
+5	B	experimental / illustration	otx5 / kctd12.1 / kctd12.2 HCR, profiles and schematic at 48 hpf			
+5	C	experimental / illustration	otx5 / kctd12.1 / kctd12.2 HCR, profiles and schematic at 72 hpf			
+5	D	computed	Section means by replicate	analysis/qc_markers/Fig5D_F_habenula_scores_and_overlap.R	qc_markers/Fig5/figures/Fig5D_region_scores.svg	qc_markers/Fig5/source_data/inner_section_scores.csv
+5	E	computed	Per-compartment 70-marker score and inner means	analysis/qc_markers/Fig5E_compartment_scores.R	qc_markers/Fig5/figures/Fig5E_spatial_score_70markers.svg	qc_markers/Fig5/source_data/sample_marker_scores.csv
+5	F	computed	Full reference marker set and confirmed bulk overlap	analysis/qc_markers/Fig5D_F_habenula_scores_and_overlap.R	qc_markers/Fig5/figures/Fig5F_marker_bulk_overlap.svg	qc_markers/Fig5/source_data/Fig5F_intersection_counts.csv
+5	G	computed	All-gene MA with both kctd comparators	analysis/qc_markers/Fig5G_all_gene_MA_candidates_kctd.R	qc_markers/Fig5/figures/Fig5G_all_gene_MA_12candidates_kctd_125x72mm.svg	qc_markers/Fig5/source_data/all_gene_screen.csv
+5	H	experimental / illustration	prkg2 HCR and intensity profile			
+5	I	experimental / illustration	tac3a HCR and intensity profile			
+S1	A	experimental / illustration	Cresyl violet sections			
+S1	B	computed	Library depth	analysis/qc_markers/FigS1_library_quality.R	qc_markers/FigS1/figures/individual_panels/FigS1B_assigned_reads.svg	qc_markers/FigS1/tables/sample_qc_metrics.csv
+S1	C	computed	Detected genes	analysis/qc_markers/FigS1_library_quality.R	qc_markers/FigS1/figures/individual_panels/FigS1C_detected_genes.svg	qc_markers/FigS1/tables/sample_qc_metrics.csv
+S1	D	computed	Depth vs detection	analysis/qc_markers/FigS1_library_quality.R	qc_markers/FigS1/figures/individual_panels/FigS1D_depth_detection.svg	qc_markers/FigS1/tables/sample_qc_metrics.csv
+S1	E	computed	Binomial thinning	analysis/qc_markers/FigS1_library_quality.R	qc_markers/FigS1/figures/individual_panels/FigS1E_rarefaction.svg	qc_markers/FigS1/tables/count_based_rarefaction_by_sample.csv
+S1	F	computed	Top 100 gene fraction	analysis/qc_markers/FigS1_library_quality.R	qc_markers/FigS1/figures/individual_panels/FigS1F_library_complexity.svg	qc_markers/FigS1/tables/sample_qc_metrics.csv
+S1	G	computed	Matched replicate correlation	analysis/qc_markers/FigS1_library_quality.R	qc_markers/FigS1/figures/individual_panels/FigS1G_replicate_concordance.svg	qc_markers/FigS1/tables/matched_replicate_correlations.csv
+S2	A	computed	35 marker grids at 22 hpf	analysis/qc_markers/FigS2-S4_regional_marker_expression.R	qc_markers/FigS2-S4/FigS2_22hpf_regional_markers.svg	qc_markers/FigS2-S4/tables/neural_marker_heatmap_source_data.csv
+S3	A	computed	35 marker grids at 48 hpf	analysis/qc_markers/FigS2-S4_regional_marker_expression.R	qc_markers/FigS2-S4/FigS3_48hpf_regional_markers.svg	qc_markers/FigS2-S4/tables/neural_marker_heatmap_source_data.csv
+S4	A	computed	35 marker grids at 72 hpf	analysis/qc_markers/FigS2-S4_regional_marker_expression.R	qc_markers/FigS2-S4/FigS4_72hpf_regional_markers.svg	qc_markers/FigS2-S4/tables/neural_marker_heatmap_source_data.csv
+S5	A	computed	Explained variance	analysis/bulk/Fig2ABC_S5AB_global_correlation_PCA.R	bulk/figures/FigS5A.svg	bulk/tables/Fig2ABC_S5AB/global_PCA_variance.csv
+S5	B	computed	Top PCs per axis	analysis/bulk/Fig2ABC_S5AB_global_correlation_PCA.R	bulk/figures/FigS5B.svg	bulk/tables/Fig2ABC_S5AB/PCA_PC_stage_AP_LR_association_screen.csv
+S5	C	computed	Pseudobulk MA contrast	analysis/bulk/S5C_plot_MA_contrasts.R	bulk/figures/FigS5C_AP.svg	bulk/tables/FigS5C/MA_all_tested_genes.csv.gz
+S5	C	computed	Pseudobulk MA contrast	analysis/bulk/S5C_plot_MA_contrasts.R	bulk/figures/FigS5C_LR.svg	bulk/tables/FigS5C/MA_all_tested_genes.csv.gz
+S5	C	computed	Pseudobulk MA contrast	analysis/bulk/S5C_plot_MA_contrasts.R	bulk/figures/FigS5C_stage.svg	bulk/tables/FigS5C/MA_all_tested_genes.csv.gz
+S5	D	computed	Top-ranked expression patterns	analysis/bulk/Fig2E_S5D_axis_effect_ranking.R	bulk/figures/FigS5D.svg	bulk/tables/Fig2E_S5D/FigS5D_displayed_row_z.csv
+S5	E	computed	Additional marker grid	analysis/bulk/S5E_regional_expression_grids.R	bulk/figures/FigS5E_elavl2.svg	bulk/tables/FigS5E/gene_expression_heatmap_source.csv
+S5	E	computed	Additional marker grid	analysis/bulk/S5E_regional_expression_grids.R	bulk/figures/FigS5E_foxg1b.svg	bulk/tables/FigS5E/gene_expression_heatmap_source.csv
+S5	E	computed	Additional marker grid	analysis/bulk/S5E_regional_expression_grids.R	bulk/figures/FigS5E_gfap.svg	bulk/tables/FigS5E/gene_expression_heatmap_source.csv
+S5	E	computed	Additional marker grid	analysis/bulk/S5E_regional_expression_grids.R	bulk/figures/FigS5E_grin1b.svg	bulk/tables/FigS5E/gene_expression_heatmap_source.csv
+S5	E	computed	Additional marker grid	analysis/bulk/S5E_regional_expression_grids.R	bulk/figures/FigS5E_lin28a.svg	bulk/tables/FigS5E/gene_expression_heatmap_source.csv
+S5	E	computed	Additional marker grid	analysis/bulk/S5E_regional_expression_grids.R	bulk/figures/FigS5E_pax2a.svg	bulk/tables/FigS5E/gene_expression_heatmap_source.csv
+S5	E	computed	Additional marker grid	analysis/bulk/S5E_regional_expression_grids.R	bulk/figures/FigS5E_phox2a.svg	bulk/tables/FigS5E/gene_expression_heatmap_source.csv
+S5	E	computed	Additional marker grid	analysis/bulk/S5E_regional_expression_grids.R	bulk/figures/FigS5E_rbfox1l.svg	bulk/tables/FigS5E/gene_expression_heatmap_source.csv
+S5	E	computed	Additional marker grid	analysis/bulk/S5E_regional_expression_grids.R	bulk/figures/FigS5E_rx1.svg	bulk/tables/FigS5E/gene_expression_heatmap_source.csv
+S5	E	computed	Additional marker grid	analysis/bulk/S5E_regional_expression_grids.R	bulk/figures/FigS5E_slc6a1b.svg	bulk/tables/FigS5E/gene_expression_heatmap_source.csv
+S5	E	computed	Additional marker grid	analysis/bulk/S5E_regional_expression_grids.R	bulk/figures/FigS5E_slc7a3b.svg	bulk/tables/FigS5E/gene_expression_heatmap_source.csv
+S5	E	computed	Additional marker grid	analysis/bulk/S5E_regional_expression_grids.R	bulk/figures/FigS5E_slc8a1a.svg	bulk/tables/FigS5E/gene_expression_heatmap_source.csv
+S6	A	computed	MuSiC fractions	analysis/mapping/06_plot_figs6_deconvolution_and_capacity.R	mapping/FigS6/figures/A_updated_full_MuSiC_deconvolution.svg	mapping/FigS6/source_data/A_revised_full_MuSiC_deconvolution.csv.gz
+S6	B	computed	Mapping mass by concentration	analysis/mapping/06_plot_figs6_deconvolution_and_capacity.R	mapping/FigS6/figures/B_updated_absolute_confidence_mapping.svg	mapping/FigS6/source_data/B_revised_confidence_weighted_mapping.csv
+S7	A	computed	Temporal inventory	analysis/mapping/07_plot_figs7_s8_state_inventories.R	mapping/FigS7-S8/figures/FigS7A_temporal_page1.svg	mapping/FigS7-S8/source_data/temporal_inventory.csv.gz
+S7	A	computed	Temporal inventory	analysis/mapping/07_plot_figs7_s8_state_inventories.R	mapping/FigS7-S8/figures/FigS7A_temporal_page2.svg	mapping/FigS7-S8/source_data/temporal_inventory.csv.gz
+S7	B	computed	AP inventory	analysis/mapping/07_plot_figs7_s8_state_inventories.R	mapping/FigS7-S8/figures/FigS7B_AP_22hpf.svg	mapping/FigS7-S8/source_data/AP_inventory.csv.gz
+S7	B	computed	AP inventory	analysis/mapping/07_plot_figs7_s8_state_inventories.R	mapping/FigS7-S8/figures/FigS7B_AP_48hpf.svg	mapping/FigS7-S8/source_data/AP_inventory.csv.gz
+S7	B	computed	AP inventory	analysis/mapping/07_plot_figs7_s8_state_inventories.R	mapping/FigS7-S8/figures/FigS7B_AP_72hpf.svg	mapping/FigS7-S8/source_data/AP_inventory.csv.gz
+S8	A	computed	Stage-matched reference atlas	analysis/mapping/07_plot_figs7_s8_state_inventories.R	mapping/FigS7-S8/figures/FigS8A_stage_matched_atlas.svg	mapping/FigS7-S8/source_data/corrected_atlas_broad_counts.csv
+S8	B	computed	Neuronal stage, AP and LR maps	analysis/mapping/07_plot_figs7_s8_state_inventories.R	mapping/FigS7-S8/figures/FigS8B_neuronal_stage_AP_LR.svg	mapping/FigS7-S8/source_data/neuronal_effects_and_support.csv.gz
+S8	C	computed	All mapped cells, replicate correlations	analysis/mapping/07_plot_figs7_s8_state_inventories.R	mapping/FigS7-S8/figures/FigS8C_all_mapped_cell_replicate_agreement.svg	mapping/FigS7-S8/source_data/FigS8C_all_mapped_cell_correlations.csv
+S9	A	experimental / illustration	cnga4 HCR			
+S9	B	experimental / illustration	gbgt1l9 HCR			
+S9	C	experimental / illustration	ompb HCR			
+S9	D	experimental / illustration	plscr3a HCR			
+S9	E	experimental / illustration	pvalb5 HCR			
+S9	F	computed	Replicate effect concordance, expressed genes	analysis/qc_markers/FigS9F_replicate_concordance_portrait.R	qc_markers/FigS9F/FigS9F_replicate_concordance_90x86mm.svg	qc_markers/Fig5/source_data/all_gene_screen.csv
+S9	G	experimental / illustration	HCR for prkcq, iffo1a, irx5b and hint3			

@@ -1,0 +1,9 @@
+sample	stage_hpf	section	replicate	region	parent	state	mapping_mass
+S72h_8_1_L1	72	1	1	L1	Telencephalon/forebrain	telencephalon (pallium), glutamatergic	6.126711306591413
+S72h_8_1_R1	72	1	1	R1	Telencephalon/forebrain	telencephalon (pallium), glutamatergic	38.74077001451951
+S72h_8_1_L1	72	1	1	L1	Telencephalon/forebrain	olfactory bulb	3.5519419676123816
+S72h_8_1_R1	72	1	1	R1	Telencephalon/forebrain	olfactory bulb	37.50832469568981
+S72h_10_1_L1	72	1	2	L1	Telencephalon/forebrain	telencephalon (pallium), glutamatergic	0.9070334635348901
+S72h_10_1_R1	72	1	2	R1	Telencephalon/forebrain	telencephalon (pallium), glutamatergic	14.789236943792394
+S72h_10_1_L1	72	1	2	L1	Telencephalon/forebrain	olfactory bulb	0.6964791279091893
+S72h_10_1_R1	72	1	2	R1	Telencephalon/forebrain	olfactory bulb	14.766224780186638
